@@ -1,16 +1,62 @@
-# React + Vite
+# StreemLy
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A sleek, responsive movie streaming UI built for browsing catalogs, trailers, and recommendations.
+**Live Demo:** [https://streemly.netlify.app/](https://streemly.netlify.app)
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+• Catalog Browsing: Explore trending, popular, across multiple categories.
+• Trailer Playback: Watch official trailers directly inside the app.
+• Smart Recommendations: Discover similar titles and personalized movie suggestions.
+• Search & Filtering: Quickly find movies by title, or release year.
+• Responsive UI: Smooth viewing experience across desktop, tablet, and mobile devices.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+• Frontend: React, Vite, JavaScript
+• Styling: Tailwind CSS
+• Linting: Oxlint
+• API: TMDB API
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+### Prerequisites
+
+Make sure you have Node.js (v18 or higher) installed on your machine.
+
+### Installation
+
+1. **Clone the repository:**
+```bash
+git clone https://github.com/James-tech857/StreemLy.git
+```
+2.**Navigate to the project folder:**
+```bash
+cd StreemLy
+```
+3. **Install dependencies:**
+```bash
+npm install
+```
+4. **Create a `.env.local` file in:** 
+```env
+VITE_API_KEY=your_api_key_here
+```
+5. **Start the development server:**
+```bash
+npm run dev
+```
+
+## Available Scripts
+
+• `npm run dev` — Runs the app in development mode.
+• `npm run build` — Bundles the app for production.
+• `npm run preview` — Previews the production build locally.
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to open an issue or submit a pull request.
+
+## License
+This project is open-source and available under the MIT License.
