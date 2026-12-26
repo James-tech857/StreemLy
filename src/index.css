@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "tailwindcss";
+
+@theme {
+  /* font-family */
+  --font-sans:"inter", sans-serif;
+  --font-heading:"Plus Jakarta Sans", sans-serif;
+  /* Existing animation */
+  --animate-fade-up: fadeUp 0.6s ease-out forwards;
+
+  /* Add as many new animations as you want */
+  --animate-slide-left: slideLeft 0.5s ease-out forwards;
+  --animate-pop: popIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-float: float 3s ease-in-out infinite;
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideLeft {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes easeChange{
+    0%,100% {transform:translatey(0.2)
+     50% {}
+
+    }
+
+  }
+}
+
