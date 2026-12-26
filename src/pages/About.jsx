@@ -27,7 +27,7 @@ function About(){
     setTimeout(()=>navigate('/Movies'),2000)
   }
   return(
-    <>
+    <div className='w-full overflow-hidden'>
     <section className='relative min-h-[80vh] overflow-hidden flex flex-col justify-center'>
        <img src={`${cinematic}`} alt="" className='absolute inset-0 w-full h-full object-cover rounded-lg ' /> 
        <div className='absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent'>
@@ -163,7 +163,7 @@ function About(){
     className='w-full  md:w-full h-76 md:h-44  lg:w-[64%] object-cover  object-[50%_68%]   lg:h-82  rounded-xl'/>
   </div>
   </section>
-    </>
+    </div>
   )
 }
 export default About
