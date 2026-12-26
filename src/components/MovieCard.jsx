@@ -14,7 +14,7 @@ function MovieCard({movie,favourite,setFavourite}){
   }
   return(
     <>
-    <Link to={`/movie/${movie.id}`} className=" block rounded-xl overflow-hidden shadow-lg bg-white dark:bg-gray-800 transition-color w-60  p-3 space-y-2 hover:scale-105 hover:shadow-xl transition-all duration-300">
+    <Link to={`/movie/${movie.id}`} className=" block rounded-xl overflow-hidden shadow-lg bg-white dark:bg-gray-800 transition-color w-full p-3 space-y-2 hover:scale-105 hover:shadow-xl transition-all duration-300">
       {movie.poster_path ? (
         <img
         className=" w-full h-40 object-cover rounded-t-xl" 
