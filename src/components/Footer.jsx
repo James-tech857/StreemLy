@@ -99,7 +99,7 @@ function Footer() {
   </div>
 
   <div>
-    <h3 className='font-bold text-lg mb-2'>Follow US</h3>
+    <h3 className='font-bold text-lg mb-2'>Follow Us</h3>
     <div className='flex gap-2'>
     <img className='invert brightness-[0.1]' src={`${instagram}`} alt="" />
     <img className='invert brightness-[0.1]' src={`${facebook}`} alt="" />
@@ -125,7 +125,7 @@ function Footer() {
     </p>
   )}
 
-  <form onSubmit={handleSubscribe} className="flex gap-2 lg:justify-center">
+  <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-2 w-full lg:justify-center">
     <input
       type="email"
       required={!isSubscribed}
@@ -133,7 +133,7 @@ function Footer() {
       value={email}
       onChange={handleEmail}
       placeholder={isSubscribed ? "You're subscribed!" : "Enter your email address"}
-      className="border-2 border-gray-400 rounded-lg px-2 py-1 min-w-0 w-full disabled:opacity-60"
+      className="border-2 border-gray-400 rounded-lg px-4 md:px-2 py-1 min-w-0 w-full  disabled:opacity-60"
     />
     <button
       type="submit"
@@ -150,7 +150,6 @@ function Footer() {
     </div>
   </div>
 
-{/* </div> */}
 <div className=' text-center border-t border-gray-600 mt-4 pt-2'>
     <p className='text-gray-400 text-sm'>&copy; 2026 StreemLy. All rights reserved.</p>
     <p className='text-gray-400 text-sm'>privacy policy Terms of Service</p>
